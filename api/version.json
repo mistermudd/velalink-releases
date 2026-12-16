@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "product": "Vela Link",
+  "repository": "mistermudd/velalink-releases",
+  "updated_at": "2026-12-16T15:02:10Z",
+  "stable": {
+    "version": "0.7.2",
+    "tag": "v0.7.2",
+    "published_at": "2026-12-16T15:02:10Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.2",
+    "notes": "# Vela Link v0.7.2\n\n### Added (Fase 11.2 — Packaging Multi-OS Compatto & Git Versioning API)\n- **macOS (`arm64`) — Bundle Auto-Contenuto & `.dmg` Drag-and-Drop (`package_macos_dmg.sh`, `Release.xcconfig`):**\n  - Build nativa Apple Silicon (`Vela Link.app` 35.7 MB, `VelaLink-0.7.2-macos-arm64.dmg` compresso 16 MB) con `libvela_ffi.dylib` incapsulata in `Contents/Frameworks/` (`@rpath`), firma automatica e collegamento drag-and-drop a `/Applications` (supporto `--install`).\n- **Microsoft Windows (`x86_64`) — Target Nativo + Installer `Setup.exe` & Portable `.zip` (`app_flutter/windows/`, `velalink.iss`, `package_windows.ps1`):**\n  - Scaffolding completo Flutter Windows (`VelaLink.exe`, icona multi-risoluzione `velalink.ico`, auto-bundling `vela_ffi.dll`) e backend C++ `PixelBufferTexture` per `vela_video_texture`.\n  - Installer grafico Inno Setup 6 (`VelaLink-0.7.2-windows-x86_64-Setup.exe`) con Menu Start, scorciatoia Desktop e Uninstaller + archivio `VelaLink-0.7.2-windows-x86_64-portable.zip`.\n- **Linux & SteamOS (`x86_64`) — `.AppImage` 1-File & Installer 1-Click (`package_linux_appimage.sh`, `install_steamdeck.sh`):**\n  - Singolo eseguibile compatto `VelaLink-0.7.2-linux-x86_64.",
+    "downloads": {
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.2/VelaLink-0.7.2-macos-arm64.dmg",
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.2/VelaLink-0.7.2-windows-x86_64-Setup.exe",
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.2/VelaLink-0.7.2-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.2/VelaLink-0.7.2-linux-x86_64.AppImage"
+    }
+  },
+  "beta": {
+    "version": "0.7.2",
+    "tag": "v0.7.2",
+    "published_at": "2026-12-16T15:02:10Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.2",
+    "notes": "# Vela Link v0.7.2\n\n### Added (Fase 11.2 — Packaging Multi-OS Compatto & Git Versioning API)\n- **macOS (`arm64`) — Bundle Auto-Contenuto & `.dmg` Drag-and-Drop (`package_macos_dmg.sh`, `Release.xcconfig`):**\n  - Build nativa Apple Silicon (`Vela Link.app` 35.7 MB, `VelaLink-0.7.2-macos-arm64.dmg` compresso 16 MB) con `libvela_ffi.dylib` incapsulata in `Contents/Frameworks/` (`@rpath`), firma automatica e collegamento drag-and-drop a `/Applications` (supporto `--install`).\n- **Microsoft Windows (`x86_64`) — Target Nativo + Installer `Setup.exe` & Portable `.zip` (`app_flutter/windows/`, `velalink.iss`, `package_windows.ps1`):**\n  - Scaffolding completo Flutter Windows (`VelaLink.exe`, icona multi-risoluzione `velalink.ico`, auto-bundling `vela_ffi.dll`) e backend C++ `PixelBufferTexture` per `vela_video_texture`.\n  - Installer grafico Inno Setup 6 (`VelaLink-0.7.2-windows-x86_64-Setup.exe`) con Menu Start, scorciatoia Desktop e Uninstaller + archivio `VelaLink-0.7.2-windows-x86_64-portable.zip`.\n- **Linux & SteamOS (`x86_64`) — `.AppImage` 1-File & Installer 1-Click (`package_linux_appimage.sh`, `install_steamdeck.sh`):**\n  - Singolo eseguibile compatto `VelaLink-0.7.2-linux-x86_64.",
+    "downloads": {
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.2/VelaLink-0.7.2-macos-arm64.dmg",
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.2/VelaLink-0.7.2-windows-x86_64-Setup.exe",
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.2/VelaLink-0.7.2-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.2/VelaLink-0.7.2-linux-x86_64.AppImage"
+    }
+  }
+}
