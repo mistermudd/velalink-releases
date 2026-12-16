@@ -2,11 +2,11 @@
   "schema_version": 1,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-16T16:27:39Z",
+  "updated_at": "2026-12-16T18:50:28Z",
   "stable": {
     "version": "0.7.5",
     "tag": "v0.7.5",
-    "published_at": "2026-12-16T16:27:39Z",
+    "published_at": "2026-12-16T18:50:28Z",
     "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.5",
     "notes": "# Vela Link v0.7.5\n\n### Added (Fase 11.6 — *ToTheTop*: Streaming Zero-Stutter, Qualità Originale & Cross-OS Pro)\n- **Step 11.6-Core (Fondamenta Cross-OS macOS / Windows / Linux & *Vela Clarity Engine v3*):**\n  - Pipeline GPU single-pass Metal (`vela_single_pass.metal`, `VelaClarityMetalRenderer.swift`): triple-buffering asincrono (`addCompletedHandler`, zero `waitUntilCompleted`), **Apple MetalFX Spatial Upscaler** (con texture privata `.renderTarget` + `MTLBlitCommandEncoder`), **Linear-Space CAS**, **Multi-Radius Temporal Debanding**, **OLED Shadow Lift**, **HDR10/EDR tone-mapping BT.2390** e **Live Split-Screen Compare**.\n  - Pacing display selezionabile (**Esports 0-Lag** vs **Smooth Cadence `CVDisplayLink`**), zero-Tokio-hop direct frame listener, `VideoToolbox` `RealTime=true` + output nativo `NV12 (420v)` e auto-hide cursore in stream.\n  - **Audio Pro Cross-OS Lock-Free**: ring SPSC stereo con micro-resampler adattivo (`±1.2%`), Opus PLC (`decode_plc_stereo_f32`) e backend modulari per **macOS** (`CoreAudio`), **Windows** (`WASAPI Shared` + `opus.dll`) e **Linux/SteamOS** (`PulseAudio/PipeWire`).\n  - **Direct Input Fast-Path (`< 0.2 ms`)** via C-FFI `vela_ffi_push_gamepad` s",
     "downloads": {
@@ -19,7 +19,7 @@
   "beta": {
     "version": "0.7.5",
     "tag": "v0.7.5",
-    "published_at": "2026-12-16T16:27:39Z",
+    "published_at": "2026-12-16T18:50:28Z",
     "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.5",
     "notes": "# Vela Link v0.7.5\n\n### Added (Fase 11.6 — *ToTheTop*: Streaming Zero-Stutter, Qualità Originale & Cross-OS Pro)\n- **Step 11.6-Core (Fondamenta Cross-OS macOS / Windows / Linux & *Vela Clarity Engine v3*):**\n  - Pipeline GPU single-pass Metal (`vela_single_pass.metal`, `VelaClarityMetalRenderer.swift`): triple-buffering asincrono (`addCompletedHandler`, zero `waitUntilCompleted`), **Apple MetalFX Spatial Upscaler** (con texture privata `.renderTarget` + `MTLBlitCommandEncoder`), **Linear-Space CAS**, **Multi-Radius Temporal Debanding**, **OLED Shadow Lift**, **HDR10/EDR tone-mapping BT.2390** e **Live Split-Screen Compare**.\n  - Pacing display selezionabile (**Esports 0-Lag** vs **Smooth Cadence `CVDisplayLink`**), zero-Tokio-hop direct frame listener, `VideoToolbox` `RealTime=true` + output nativo `NV12 (420v)` e auto-hide cursore in stream.\n  - **Audio Pro Cross-OS Lock-Free**: ring SPSC stereo con micro-resampler adattivo (`±1.2%`), Opus PLC (`decode_plc_stereo_f32`) e backend modulari per **macOS** (`CoreAudio`), **Windows** (`WASAPI Shared` + `opus.dll`) e **Linux/SteamOS** (`PulseAudio/PipeWire`).\n  - **Direct Input Fast-Path (`< 0.2 ms`)** via C-FFI `vela_ffi_push_gamepad` s",
     "downloads": {
