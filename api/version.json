@@ -2,31 +2,31 @@
   "schema_version": 1,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-16T18:50:28Z",
+  "updated_at": "2026-12-17T09:39:01Z",
   "stable": {
-    "version": "0.7.5",
-    "tag": "v0.7.5",
-    "published_at": "2026-12-16T18:50:28Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.5",
-    "notes": "# Vela Link v0.7.5\n\n### Added (Fase 11.6 — *ToTheTop*: Streaming Zero-Stutter, Qualità Originale & Cross-OS Pro)\n- **Step 11.6-Core (Fondamenta Cross-OS macOS / Windows / Linux & *Vela Clarity Engine v3*):**\n  - Pipeline GPU single-pass Metal (`vela_single_pass.metal`, `VelaClarityMetalRenderer.swift`): triple-buffering asincrono (`addCompletedHandler`, zero `waitUntilCompleted`), **Apple MetalFX Spatial Upscaler** (con texture privata `.renderTarget` + `MTLBlitCommandEncoder`), **Linear-Space CAS**, **Multi-Radius Temporal Debanding**, **OLED Shadow Lift**, **HDR10/EDR tone-mapping BT.2390** e **Live Split-Screen Compare**.\n  - Pacing display selezionabile (**Esports 0-Lag** vs **Smooth Cadence `CVDisplayLink`**), zero-Tokio-hop direct frame listener, `VideoToolbox` `RealTime=true` + output nativo `NV12 (420v)` e auto-hide cursore in stream.\n  - **Audio Pro Cross-OS Lock-Free**: ring SPSC stereo con micro-resampler adattivo (`±1.2%`), Opus PLC (`decode_plc_stereo_f32`) e backend modulari per **macOS** (`CoreAudio`), **Windows** (`WASAPI Shared` + `opus.dll`) e **Linux/SteamOS** (`PulseAudio/PipeWire`).\n  - **Direct Input Fast-Path (`< 0.2 ms`)** via C-FFI `vela_ffi_push_gamepad` s",
+    "version": "0.7.6",
+    "tag": "v0.7.6",
+    "published_at": "2026-12-17T09:39:01Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.6",
+    "notes": "# Vela Link v0.7.6\n\n### Fixed & Improved (Cross-OS Stabilization & Polish — Windows / Steam Deck / macOS)\n- **Steam Deck / Linux `SIGSEGV` risolto (`vela_video_texture_plugin.cc`)**: copia thread-safe del pixel buffer protetta da mutex + coalescing `std::atomic<bool>` su `g_idle_add` (elimina il crash su Xbox, PS5 e xCloud all'avvio dello stream).\n- **Windows Xbox schermo nero (`0.0 FPS`) & Vela Doctor (`webrtc_transport.rs`, `session.rs`)**: H.264 High Profile (`64002a`/`640032`) negoziato solo con decoder hardware (`caps.h264_hw`), evitando il rifiuto di `OpenH264` software su Windows; `WifiSpikeDetector` disattivato quando `delta_frames == 0`; deduplicato il messaggio di errore connessione.\n- **Login, QR Code, Modalità Locale & xCloud (`qr.rs`, `login_page.dart`, `engine_controller.dart`, `vela_top_header.dart`, `session.rs`, `updater.rs`, `engine.rs`)**:\n  - QR Code Login corretto (URL `verification_uri` pulito senza `?otc=` rotto + quiet zone ISO 4 moduli).\n  - **Accesso senza account Microsoft (Modalità Locale)** per usare subito PlayStation 5 senza login MS (nascondendo xCloud).\n  - Riparato *\"Aggiungi account Microsoft\"* dal menu account; silenziato il falso errore restore ",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.5/VelaLink-0.7.5-macos-arm64.dmg",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.5/VelaLink-0.7.5-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.5/VelaLink-0.7.5-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.5/VelaLink-0.7.5-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-macos-arm64.dmg",
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-windows-x86_64-Setup.exe",
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-linux-x86_64.AppImage"
     }
   },
   "beta": {
-    "version": "0.7.5",
-    "tag": "v0.7.5",
-    "published_at": "2026-12-16T18:50:28Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.5",
-    "notes": "# Vela Link v0.7.5\n\n### Added (Fase 11.6 — *ToTheTop*: Streaming Zero-Stutter, Qualità Originale & Cross-OS Pro)\n- **Step 11.6-Core (Fondamenta Cross-OS macOS / Windows / Linux & *Vela Clarity Engine v3*):**\n  - Pipeline GPU single-pass Metal (`vela_single_pass.metal`, `VelaClarityMetalRenderer.swift`): triple-buffering asincrono (`addCompletedHandler`, zero `waitUntilCompleted`), **Apple MetalFX Spatial Upscaler** (con texture privata `.renderTarget` + `MTLBlitCommandEncoder`), **Linear-Space CAS**, **Multi-Radius Temporal Debanding**, **OLED Shadow Lift**, **HDR10/EDR tone-mapping BT.2390** e **Live Split-Screen Compare**.\n  - Pacing display selezionabile (**Esports 0-Lag** vs **Smooth Cadence `CVDisplayLink`**), zero-Tokio-hop direct frame listener, `VideoToolbox` `RealTime=true` + output nativo `NV12 (420v)` e auto-hide cursore in stream.\n  - **Audio Pro Cross-OS Lock-Free**: ring SPSC stereo con micro-resampler adattivo (`±1.2%`), Opus PLC (`decode_plc_stereo_f32`) e backend modulari per **macOS** (`CoreAudio`), **Windows** (`WASAPI Shared` + `opus.dll`) e **Linux/SteamOS** (`PulseAudio/PipeWire`).\n  - **Direct Input Fast-Path (`< 0.2 ms`)** via C-FFI `vela_ffi_push_gamepad` s",
+    "version": "0.7.6",
+    "tag": "v0.7.6",
+    "published_at": "2026-12-17T09:39:01Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.6",
+    "notes": "# Vela Link v0.7.6\n\n### Fixed & Improved (Cross-OS Stabilization & Polish — Windows / Steam Deck / macOS)\n- **Steam Deck / Linux `SIGSEGV` risolto (`vela_video_texture_plugin.cc`)**: copia thread-safe del pixel buffer protetta da mutex + coalescing `std::atomic<bool>` su `g_idle_add` (elimina il crash su Xbox, PS5 e xCloud all'avvio dello stream).\n- **Windows Xbox schermo nero (`0.0 FPS`) & Vela Doctor (`webrtc_transport.rs`, `session.rs`)**: H.264 High Profile (`64002a`/`640032`) negoziato solo con decoder hardware (`caps.h264_hw`), evitando il rifiuto di `OpenH264` software su Windows; `WifiSpikeDetector` disattivato quando `delta_frames == 0`; deduplicato il messaggio di errore connessione.\n- **Login, QR Code, Modalità Locale & xCloud (`qr.rs`, `login_page.dart`, `engine_controller.dart`, `vela_top_header.dart`, `session.rs`, `updater.rs`, `engine.rs`)**:\n  - QR Code Login corretto (URL `verification_uri` pulito senza `?otc=` rotto + quiet zone ISO 4 moduli).\n  - **Accesso senza account Microsoft (Modalità Locale)** per usare subito PlayStation 5 senza login MS (nascondendo xCloud).\n  - Riparato *\"Aggiungi account Microsoft\"* dal menu account; silenziato il falso errore restore ",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.5/VelaLink-0.7.5-macos-arm64.dmg",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.5/VelaLink-0.7.5-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.5/VelaLink-0.7.5-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.5/VelaLink-0.7.5-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-macos-arm64.dmg",
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-windows-x86_64-Setup.exe",
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-linux-x86_64.AppImage"
     }
   }
 }
