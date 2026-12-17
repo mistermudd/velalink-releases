@@ -2,31 +2,31 @@
   "schema_version": 1,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-17T11:05:41Z",
+  "updated_at": "2026-12-17T14:12:56Z",
   "stable": {
-    "version": "0.7.6",
-    "tag": "v0.7.6",
-    "published_at": "2026-12-17T11:05:41Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.6",
-    "notes": "### Fixed & Improved (Cross-OS Stabilization & Polish — Windows / Steam Deck / macOS)\n- **Steam Deck / Linux `SIGSEGV` risolto (`vela_video_texture_plugin.cc`)**: copia thread-safe del pixel buffer protetta da mutex + coalescing `std::atomic<bool>` su `g_idle_add` (elimina il crash su Xbox, PS5 e xCloud all'avvio dello stream).\n- **Windows Xbox schermo nero (`0.0 FPS`) & Vela Doctor (`webrtc_transport.rs`, `session.rs`)**: H.264 High Profile (`64002a`/`640032`) negoziato solo con decoder hardware (`caps.h264_hw`), evitando il rifiuto di `OpenH264` software su Windows; `WifiSpikeDetector` disattivato quando `delta_frames == 0`; deduplicato il messaggio di errore connessione.\n- **Login, QR Code, Modalità Locale & xCloud (`qr.rs`, `login_page.dart`, `engine_controller.dart`, `vela_top_header.dart`, `session.rs`, `updater.rs`, `engine.rs`)**:\n  - QR Code Login corretto (URL `verification_uri` pulito senza `?otc=` rotto + quiet zone ISO 4 moduli).\n  - **Accesso senza account Microsoft (Modalità Locale)** per usare subito PlayStation 5 senza login MS (nascondendo xCloud).\n  - Riparato *\"Aggiungi account Microsoft\"* dal menu account; silenziato il falso errore restore token a freddo su St",
+    "version": "0.7.7",
+    "tag": "v0.7.7",
+    "published_at": "2026-12-17T14:12:56Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.7",
+    "notes": "### Fixed & Improved (Steam Deck Stability, Cross-OS Controllers, xCloud API & UX Diagnostics)\n- **Steam Deck / Linux Core Dump risolto (`linux_hw_probe.rs`, `capabilities.rs`, `vela_video_texture_plugin.cc`)**:\n  - Eliminato ogni `dlclose` su `libvulkan.so.1`, `libva.so.2`, `libva-drm.so.2` e `libEGL.so.1` (uso `RTLD_NODELETE` + `OnceLock` cache) per evitare corruzioni Mesa/RADV/LLVM su SteamOS.\n  - Resa 100% thread-safe la callback frame Rust→GTK tramite `std::shared_ptr<FrameBridgeState>` (zero chiamate `g_object_ref` fuori dal main thread GTK).\n  - Su Linux `capabilities.rs` mantiene `h264_hw = false` finché il decoder HW Vulkan/VA-API non è attivo, negoziando H.264 Baseline/Main compatibile con OpenH264.\n- **Controller nativi finalmente attivi su Windows & Steam Deck (`engine.rs`, `controller_manager.rs`, `windows_xinput.rs`)**:\n  - `ControllerManager` (XInput + WinMM DualSense/HID 0..16 su Windows, `evdev` con filtro `ABS_X + BTN_SOUTH` su Linux/SteamOS) ora viene avviato dentro `VelaEngine::start()` e condivide lo stato in tempo reale con tutti gli stream (Xbox, PS5, xCloud) e con la UI Flutter (`GamepadStatusChanged`).\n- **xCloud HTTP 500 risolto (`session_api.rs`)**:\n  - `",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-macos-arm64.dmg",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.7/VelaLink-0.7.7-macos-arm64.dmg",
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.7/VelaLink-0.7.7-windows-x86_64-Setup.exe",
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.7/VelaLink-0.7.7-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.7/VelaLink-0.7.7-linux-x86_64.AppImage"
     }
   },
   "beta": {
-    "version": "0.7.6",
-    "tag": "v0.7.6",
-    "published_at": "2026-12-17T11:05:41Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.6",
-    "notes": "### Fixed & Improved (Cross-OS Stabilization & Polish — Windows / Steam Deck / macOS)\n- **Steam Deck / Linux `SIGSEGV` risolto (`vela_video_texture_plugin.cc`)**: copia thread-safe del pixel buffer protetta da mutex + coalescing `std::atomic<bool>` su `g_idle_add` (elimina il crash su Xbox, PS5 e xCloud all'avvio dello stream).\n- **Windows Xbox schermo nero (`0.0 FPS`) & Vela Doctor (`webrtc_transport.rs`, `session.rs`)**: H.264 High Profile (`64002a`/`640032`) negoziato solo con decoder hardware (`caps.h264_hw`), evitando il rifiuto di `OpenH264` software su Windows; `WifiSpikeDetector` disattivato quando `delta_frames == 0`; deduplicato il messaggio di errore connessione.\n- **Login, QR Code, Modalità Locale & xCloud (`qr.rs`, `login_page.dart`, `engine_controller.dart`, `vela_top_header.dart`, `session.rs`, `updater.rs`, `engine.rs`)**:\n  - QR Code Login corretto (URL `verification_uri` pulito senza `?otc=` rotto + quiet zone ISO 4 moduli).\n  - **Accesso senza account Microsoft (Modalità Locale)** per usare subito PlayStation 5 senza login MS (nascondendo xCloud).\n  - Riparato *\"Aggiungi account Microsoft\"* dal menu account; silenziato il falso errore restore token a freddo su St",
+    "version": "0.7.7",
+    "tag": "v0.7.7",
+    "published_at": "2026-12-17T14:12:56Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.7",
+    "notes": "### Fixed & Improved (Steam Deck Stability, Cross-OS Controllers, xCloud API & UX Diagnostics)\n- **Steam Deck / Linux Core Dump risolto (`linux_hw_probe.rs`, `capabilities.rs`, `vela_video_texture_plugin.cc`)**:\n  - Eliminato ogni `dlclose` su `libvulkan.so.1`, `libva.so.2`, `libva-drm.so.2` e `libEGL.so.1` (uso `RTLD_NODELETE` + `OnceLock` cache) per evitare corruzioni Mesa/RADV/LLVM su SteamOS.\n  - Resa 100% thread-safe la callback frame Rust→GTK tramite `std::shared_ptr<FrameBridgeState>` (zero chiamate `g_object_ref` fuori dal main thread GTK).\n  - Su Linux `capabilities.rs` mantiene `h264_hw = false` finché il decoder HW Vulkan/VA-API non è attivo, negoziando H.264 Baseline/Main compatibile con OpenH264.\n- **Controller nativi finalmente attivi su Windows & Steam Deck (`engine.rs`, `controller_manager.rs`, `windows_xinput.rs`)**:\n  - `ControllerManager` (XInput + WinMM DualSense/HID 0..16 su Windows, `evdev` con filtro `ABS_X + BTN_SOUTH` su Linux/SteamOS) ora viene avviato dentro `VelaEngine::start()` e condivide lo stato in tempo reale con tutti gli stream (Xbox, PS5, xCloud) e con la UI Flutter (`GamepadStatusChanged`).\n- **xCloud HTTP 500 risolto (`session_api.rs`)**:\n  - `",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-macos-arm64.dmg",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.6/VelaLink-0.7.6-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.7/VelaLink-0.7.7-macos-arm64.dmg",
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.7/VelaLink-0.7.7-windows-x86_64-Setup.exe",
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.7/VelaLink-0.7.7-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.7.7/VelaLink-0.7.7-linux-x86_64.AppImage"
     }
   }
 }
