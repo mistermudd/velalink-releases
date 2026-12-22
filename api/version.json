@@ -2,11 +2,11 @@
   "schema_version": 1,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-22T17:15:15Z",
+  "updated_at": "2026-12-22T17:20:47Z",
   "stable": {
     "version": "0.7.8",
     "tag": "v0.7.8",
-    "published_at": "2026-12-22T17:15:15Z",
+    "published_at": "2026-12-22T17:20:47Z",
     "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.8",
     "notes": "### Fixed (Windows Streaming Freeze & Full Diagnostic Stream Telemetry)\n- **Windows Streaming Freeze risolto (`vela_video_texture_plugin.cpp`, `backend_windows.rs`)**:\n  - Aggiunto **coalescing atomico** (`frame_pending_` + reset di sicurezza 250 ms) su `OnRustFrameAvailable` per evitare la saturazione della coda messaggi di Flutter Windows a 60–120 Hz.\n  - Implementato **double-buffering** (`pixel_buffers_[2]` + `memcpy`) in `CopyPixelBuffer` così il thread ANGLE/D3D11 non legge mai un buffer in sovrascrittura.\n  - Aggiunto sleep di guardia (5 ms) sul fallback errore `IAudioRenderClient::GetBuffer` in WASAPI (`backend_windows.rs`) per evitare spin CPU al 100%.\n- **Tracciamento completo in `velalink.log` (`diagnostics.rs`, `engine.rs`)**:\n  - Aggiunto `spawn_engine_event_logger` che registra automaticamente su `velalink.log` avvio/stop di ogni stream (Xbox, PS5, xCloud), errori, avvisi rete, heartbeat telemetrico ogni 10 secondi (`fps_dec`, `fps_pres`, `bitrate`, `decode_ms`, `present_ms`, `rtt_ms`, `loss`, `backend`) e alert `[STALL]` immediati dopo 3s di blocco.",
     "downloads": {
@@ -19,7 +19,7 @@
   "beta": {
     "version": "0.7.8",
     "tag": "v0.7.8",
-    "published_at": "2026-12-22T17:15:15Z",
+    "published_at": "2026-12-22T17:20:47Z",
     "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.7.8",
     "notes": "### Fixed (Windows Streaming Freeze & Full Diagnostic Stream Telemetry)\n- **Windows Streaming Freeze risolto (`vela_video_texture_plugin.cpp`, `backend_windows.rs`)**:\n  - Aggiunto **coalescing atomico** (`frame_pending_` + reset di sicurezza 250 ms) su `OnRustFrameAvailable` per evitare la saturazione della coda messaggi di Flutter Windows a 60–120 Hz.\n  - Implementato **double-buffering** (`pixel_buffers_[2]` + `memcpy`) in `CopyPixelBuffer` così il thread ANGLE/D3D11 non legge mai un buffer in sovrascrittura.\n  - Aggiunto sleep di guardia (5 ms) sul fallback errore `IAudioRenderClient::GetBuffer` in WASAPI (`backend_windows.rs`) per evitare spin CPU al 100%.\n- **Tracciamento completo in `velalink.log` (`diagnostics.rs`, `engine.rs`)**:\n  - Aggiunto `spawn_engine_event_logger` che registra automaticamente su `velalink.log` avvio/stop di ogni stream (Xbox, PS5, xCloud), errori, avvisi rete, heartbeat telemetrico ogni 10 secondi (`fps_dec`, `fps_pres`, `bitrate`, `decode_ms`, `present_ms`, `rtt_ms`, `loss`, `backend`) e alert `[STALL]` immediati dopo 3s di blocco.",
     "downloads": {
