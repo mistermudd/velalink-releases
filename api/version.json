@@ -2,13 +2,13 @@
   "schema_version": 1,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-23T14:17:56Z",
+  "updated_at": "2026-12-23T14:19:34Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
-    "published_at": "2026-12-23T14:17:56Z",
+    "published_at": "2026-12-23T14:19:34Z",
     "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.8.0",
-    "notes": "### Added & Improved (Hardware Zero-Copy Across Windows & SteamOS, HDR10 & SessionAutopilot)\n- **Windows D3D11VA Zero-Copy & HEVC HDR10 (`d3d11va_com.rs`, `d3d11va_decoder.rs`, `vela_clarity_d3d11.h`, `windows_mf_opus.rs`)**:\n  - Enabled **D3D11VA zero-copy** decoding at 60 FPS by default, with full MFT drain and automatic **HEVC Main10 HDR10** (`ID3D11VideoContext1`) detection and decoding.\n  - Added **Vela Clarity HLSL DXBC** post-processing shader with 3-slot SRV cache and encrypted shader vault bundling.\n  - Added native **`MSOpusDecoder`** audio decoding via Media Foundation, **100 ms WASAPI buffer** tuning, and **Wi-Fi Low-Latency Optimizer**.\n- **SteamOS / Linux VA-API NV12 Zero-Copy**:\n  - Hardware **VA-API NV12 DMA-BUF zero-copy** decoding (~1.3 ms decode at 60 FPS), **Vela Clarity GLSL ES 3.0**, **PowerTier** (Eco / Balanced / Ultra), and Steam shortcut artwork embedding.\n- **Continuous `SessionAutopilot` (`autotune.rs`, `diagnostics.rs`, `engine.rs`)**:\n  - Evaluates stream telemetry every 10s (`rtt`, `drop_delta`, `pres_ms`, `fps_pres`) with hysteresis (step-down after 20s degraded, step-up after 60s stable).\n- **Settings & UX (`settings_page.dart`)**:\n  - Exposed the *",
+    "notes": "﻿Vela Link v0.8.0 — Hardware Decode Zero-Copy (Windows D3D11VA + SteamOS VA-API DMA-BUF), HEVC Main10 HDR10 automatico con switch in Impostazioni e menu rapido, Vela Clarity GPU HLSL DXBC & GLSL ES 3.0, SessionAutopilot continuo con isteresi, MSOpusDecoder nativo Windows (WASAPI 100 ms) e Wi-Fi Low-Latency Optimizer.",
     "downloads": {
       "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-macos-arm64.dmg",
       "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-windows-x86_64-Setup.exe",
@@ -19,9 +19,9 @@
   "beta": {
     "version": "0.8.0",
     "tag": "v0.8.0",
-    "published_at": "2026-12-23T14:17:56Z",
+    "published_at": "2026-12-23T14:19:34Z",
     "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.8.0",
-    "notes": "### Added & Improved (Hardware Zero-Copy Across Windows & SteamOS, HDR10 & SessionAutopilot)\n- **Windows D3D11VA Zero-Copy & HEVC HDR10 (`d3d11va_com.rs`, `d3d11va_decoder.rs`, `vela_clarity_d3d11.h`, `windows_mf_opus.rs`)**:\n  - Enabled **D3D11VA zero-copy** decoding at 60 FPS by default, with full MFT drain and automatic **HEVC Main10 HDR10** (`ID3D11VideoContext1`) detection and decoding.\n  - Added **Vela Clarity HLSL DXBC** post-processing shader with 3-slot SRV cache and encrypted shader vault bundling.\n  - Added native **`MSOpusDecoder`** audio decoding via Media Foundation, **100 ms WASAPI buffer** tuning, and **Wi-Fi Low-Latency Optimizer**.\n- **SteamOS / Linux VA-API NV12 Zero-Copy**:\n  - Hardware **VA-API NV12 DMA-BUF zero-copy** decoding (~1.3 ms decode at 60 FPS), **Vela Clarity GLSL ES 3.0**, **PowerTier** (Eco / Balanced / Ultra), and Steam shortcut artwork embedding.\n- **Continuous `SessionAutopilot` (`autotune.rs`, `diagnostics.rs`, `engine.rs`)**:\n  - Evaluates stream telemetry every 10s (`rtt`, `drop_delta`, `pres_ms`, `fps_pres`) with hysteresis (step-down after 20s degraded, step-up after 60s stable).\n- **Settings & UX (`settings_page.dart`)**:\n  - Exposed the *",
+    "notes": "﻿Vela Link v0.8.0 — Hardware Decode Zero-Copy (Windows D3D11VA + SteamOS VA-API DMA-BUF), HEVC Main10 HDR10 automatico con switch in Impostazioni e menu rapido, Vela Clarity GPU HLSL DXBC & GLSL ES 3.0, SessionAutopilot continuo con isteresi, MSOpusDecoder nativo Windows (WASAPI 100 ms) e Wi-Fi Low-Latency Optimizer.",
     "downloads": {
       "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-macos-arm64.dmg",
       "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-windows-x86_64-Setup.exe",
