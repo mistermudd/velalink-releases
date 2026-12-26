@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="assets/velalink.png" alt="Vela Link Logo" width="136" height="136" />
 
@@ -6,28 +6,31 @@
 
 ### Smooth, low-latency game streaming across your screens.
 
-Play your **Xbox**, **PlayStation 5**, and **xCloud** games on **Steam Deck**, **Linux**, **macOS**, and **Windows** — built with a fast Rust core, a gamepad-first **Console OS** interface, and real-time network diagnostics.
+Play your **PC (Vela Link Host)**, **Xbox**, **PlayStation 5**, and **xCloud** games on **Windows**, **Steam Deck / Linux**, and **macOS** — built with a fast Rust core, a gamepad-first **Console OS** interface, and zero ads.
 
 <p>
-  <a href="https://github.com/mistermudd/velalink-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/mistermudd/velalink-releases?style=for-the-badge&label=Latest&color=2563eb" alt="Latest Release" />
+  <a href="https://vela-link.pages.dev/">
+    <img src="https://img.shields.io/badge/Website-vela--link.pages.dev-2ceaa3?style=for-the-badge&logoColor=041a13" alt="Official Website" />
+  </a>
+  <a href="https://github.com/mistermudd/velalink-releases/releases">
+    <img src="https://img.shields.io/github/v/release/mistermudd/velalink-releases?include_prereleases&style=for-the-badge&label=Beta&color=38bdf8" alt="Latest Beta" />
   </a>
   <a href="https://github.com/mistermudd/velalink-releases/releases">
     <img src="https://img.shields.io/github/downloads/mistermudd/velalink-releases/total?style=for-the-badge&label=Downloads&color=16a34a" alt="Total Downloads" />
   </a>
   <a href="https://ko-fi.com/J6D32CYLOV">
-    <img src="https://img.shields.io/badge/Support-Ko--fi-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
+    <img src="https://img.shields.io/badge/Support-Ko--fi-f4b860?style=for-the-badge&logo=ko-fi&logoColor=231403" alt="Support on Ko-fi" />
   </a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Steam%20Deck%20%2F%20SteamOS-Supported-1b2838?style=flat-square&logo=steam&logoColor=white" alt="Steam Deck" />
-  <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS Apple Silicon" />
   <img src="https://img.shields.io/badge/Windows-x86__64-0078d4?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Linux-AppImage-fcc624?style=flat-square&logo=linux&logoColor=black" alt="Linux AppImage" />
+  <img src="https://img.shields.io/badge/Steam%20Deck%20%2F%20SteamOS-Coming%20Soon-1b2838?style=flat-square&logo=steam&logoColor=white" alt="Steam Deck" />
+  <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS Apple Silicon" />
+  <img src="https://img.shields.io/badge/License-Proprietary%20%2F%20Zero%20GPL-2ceaa3?style=flat-square" alt="Zero GPL" />
 </p>
 
-**[⬇️ Download](#-downloads)** · **[✨ Features](#-features)** · **[🚀 Install Guide](#-installation)** · **[❓ FAQ](#-faq)** · **[🐞 Report a Bug](#-troubleshooting--bug-reports)** · **[☕ Support](#-support-vela-link)**
+**[🌐 Website](https://vela-link.pages.dev/)** · **[⬇️ Download](#-downloads)** · **[✨ Features](#-features)** · **[🚀 Install Guide](#-installation)** · **[❓ FAQ](#-faq)** · **[🐛 Report a Bug](#-troubleshooting--bug-reports)** · **[☕ Support](#-support-vela-link)**
 
 </div>
 
@@ -39,152 +42,109 @@ Stream your favorite libraries from one lightweight app:
 
 | Source | Supported | Notes |
 | :--- | :---: | :--- |
-| **Xbox Remote Play** | ✅ | Console discovery, wake, low-latency streaming |
-| **PlayStation 5 Remote Play** | ✅ | Built-in PS5 support with DualSense / controller input |
-| **Xbox Cloud Gaming (xCloud)** | ✅ | Cloud play with Microsoft account sign-in |
-| **Local Mode *(PS5 without MS login)*** | ✅ | Jump straight into PS5 without signing into Microsoft |
+| **Vela Link Host (Windows PC)** | ✅ | End-to-end encrypted PC streaming (`Ed25519` + `ChaCha20-Poly1305`), DPAPI & UDP 443 Relay |
+| **Xbox Remote Play** | ✅ | Console discovery, wake, power-off tracking, low-latency streaming |
+| **PlayStation 5 Remote Play** | ✅ | Built-in PS5 support with DualSense / trackpad & power-off tracking |
+| **Xbox Cloud Gaming (xCloud)** | ✅ | Cloud play with Microsoft account sign-in & Free-to-Play fallback |
+| **Local Mode *(PS5 / Host without MS login)*** | ✅ | Jump straight in without signing into Microsoft |
 
 ---
 
 ## ⬇️ Downloads
 
-Download the package for your system from the **[Latest Release](https://github.com/mistermudd/velalink-releases/releases/latest)**:
+Grab the latest packages from the **[official website](https://vela-link.pages.dev/)** or directly from **[GitHub Releases](https://github.com/mistermudd/velalink-releases/releases)**:
 
-| Operating System | File | Best For |
+| Component / OS | File | Status |
 | :--- | :--- | :--- |
-| **Steam Deck / Linux (`x86_64`)** | `VelaLink-<version>-linux-x86_64.AppImage` | Single portable executable — ideal for SteamOS Desktop & Gaming Mode |
-| **macOS *(Apple Silicon)*** | `VelaLink-<version>-macos-arm64.dmg` | Standard drag-and-drop app installer |
-| **Windows (`x86_64`)** | `VelaLink-<version>-windows-x86_64-Setup.exe` | Full Windows installer |
-| **Windows *(Portable)*** | `VelaLink-<version>-windows-x86_64-portable.zip` | Extract and run with no installer |
+| **Vela Link App — Windows (`x86_64`)** | `VelaLink-<version>-windows-x86_64-Setup.exe` / `portable.zip` | ✅ Beta live (`v0.9.0-beta.3`) |
+| **Vela Link Host — Windows (`x86_64`)** | `VelaLinkHost-<version>-windows-x86_64-Setup.exe` / `portable.zip` | ✅ Beta live (`host-v0.1.0-beta.2`) |
+| **Steam Deck / Linux (`x86_64`)** | `VelaLink-<version>-linux-x86_64.AppImage` | ⏳ Coming with next CI build |
+| **macOS *(Apple Silicon)*** | `VelaLink-<version>-macos-arm64.dmg` | ⏳ Coming with next CI build |
 
 > [!TIP]
-> **Want to test early builds?** Pre-releases are tagged `vX.Y.Z-beta.N` on the [Releases page](https://github.com/mistermudd/velalink-releases/releases). Stable releases use clean version tags (`vX.Y.Z`).
+> **Independent versioning:** The client App (`vX.Y.Z-beta.N`) and Windows PC Host (`host-vX.Y.Z-beta.N`) update independently via `api/version.json` with SHA-256 verification.
 
 ---
 
 ## ✨ Features
 
-### ⚡ Streaming & Visual Quality
-- **Low-Latency Engine** — Tuned for responsive remote play on handhelds and desktops, with dynamic jitter buffering and automatic catch-up.
-- **Hardware-First Pipeline** — Uses native platform video acceleration where available (**VideoToolbox** on macOS, plus optimized fallbacks across Linux/Windows).
-- **Vela Clarity Engine** — Real-time image tuning with **CAS sharpening**, contrast, saturation, brightness presets, and **Apple MetalFX** enhancement on macOS.
-- **Smooth Console OS Interface** — Clean 60 / 90 / 120 Hz animations designed for both handheld screens and large monitors.
-
-### 🎮 Controllers & Input
-- **Gamepad-First Navigation** — Built to feel natural on **Steam Deck Gaming Mode** and living-room setups without reaching for a mouse.
-- **Native Controller Support** —
-  - **Linux / SteamOS:** `evdev` gamepad support
-  - **Windows:** **XInput** + native **DualSense / DualShock 4** HID support
-  - **macOS:** native controller mapping
-- **Pre-Stream Controller Check** — Friendly prompt if no controller is detected before launching a session.
-
-### 🌐 Networking & Diagnostics
-- **Vela Doctor** — Real-time telemetry monitoring FPS, decode/present latency, bitrate, RTT, and packet loss.
-- **Connectivity Tiers Guide** — Clear explanations for **LAN / Wi-Fi**, **NAT / UPnP / NAT-PMP**, and **MTU** tuning right inside the Network screen.
-- **Actionable Error Banners** — Human-readable titles, error codes, practical tips, expandable technical details, and one-click copy.
-- **Built-In Logging (`velalink.log`)** — View or copy live diagnostic logs directly from **Settings → Open Log**.
-
-### 🧭 Everyday Convenience
-- **QR Code Login** — Quick sign-in designed for Steam Deck and couch gaming.
-- **Instant Local Mode** — Use PlayStation 5 Remote Play without linking a Microsoft account.
-- **Update Notifications** — Checks the lightweight `api/version.json` manifest hosted right in this repository.
+- **Low-Latency Zero-Copy Pipeline** — `D3D11VA` on Windows, `VA-API DMA-BUF` on SteamOS/Linux, `VideoToolbox` on macOS, HEVC 10-bit HDR10, and CAS sharpening.
+- **Vela Link Host (E2E Encrypted)** — Stream your Windows PC locally or away from home over our zero-knowledge UDP `443` Relay, with keys protected by Windows DPAPI and optional launch-on-startup.
+- **Gamepad-First Console OS UX** — Smooth 60 / 90 / 120 Hz interface, live stick/gyro calibration, DualSense & Steam Deck trackpad mapping, and in-stream Quick Drawer.
+- **Verified Auto-Updater** — Automatic update popup, Stable / Beta channels, SHA-256 verification, silent Windows upgrade, and atomic Linux `.AppImage` self-replacement.
+- **Zero Ads & Transparent Diagnostics** — Completely free with no ads or trackers. Sanitized Beta error/stall reports (no passwords or tokens) help us ship fixes faster.
 
 ---
 
 ## 🚀 Installation
 
 <details open>
+<summary><b>Windows (x86_64) — App & Host</b></summary>
+
+1. Download `VelaLink-<version>-windows-x86_64-Setup.exe` (and optionally `VelaLinkHost-<version>-windows-x86_64-Setup.exe` on the PC you want to stream from).
+2. Run the installer and launch **Vela Link**.
+3. Future updates can be downloaded and installed silently right from the in-app popup.
+
+</details>
+
+<details>
 <summary><b>Steam Deck / Linux (SteamOS)</b></summary>
 
-1. Download `VelaLink-<version>-linux-x86_64.AppImage` from the [Latest Release](https://github.com/mistermudd/velalink-releases/releases/latest).
-2. Make it executable:
-   - **GUI:** Right-click the file → **Properties** → **Permissions** → check **Is executable**.
-   - **Terminal:**
-     ```bash
-     chmod +x VelaLink-*-linux-x86_64.AppImage
-     ```
-3. *(Optional, recommended for Steam Deck)* Add it to **Gaming Mode**:
-   - In Desktop Mode, open **Steam** → **Games** → **Add a Non-Steam Game to My Library…**
-   - Browse and select the `.AppImage` file.
-   - Return to **Gaming Mode** and launch **Vela Link** from your Library.
+1. Download `VelaLink-<version>-linux-x86_64.AppImage`.
+2. Make it executable (`chmod +x VelaLink-*-linux-x86_64.AppImage`).
+3. Add it to Steam as a Non-Steam Game to launch directly from Gaming Mode.
 
 </details>
 
 <details>
 <summary><b>macOS (Apple Silicon)</b></summary>
 
-1. Download `VelaLink-<version>-macos-arm64.dmg`.
-2. Open the `.dmg` and drag **Vela Link** into **Applications**.
-3. If macOS displays a Gatekeeper warning on first launch (because the app is distributed outside the Mac App Store):
-   - Go to **System Settings → Privacy & Security**
-   - Scroll down and click **Open Anyway** next to Vela Link.
-
-</details>
-
-<details>
-<summary><b>Windows (x86_64)</b></summary>
-
-- **Installer (recommended):** Run `VelaLink-<version>-windows-x86_64-Setup.exe` and follow the wizard.
-- **Portable:** Extract `VelaLink-<version>-windows-x86_64-portable.zip` to a folder of your choice and run `VelaLink.exe`.
+1. Download `VelaLink-<version>-macos-arm64.dmg` and drag **Vela Link** into **Applications**.
+2. On first launch, allow it under **System Settings → Privacy & Security → Open Anyway**.
 
 </details>
 
 ---
 
-## 📶 Quick Tips for the Best Stream
+## 📶 Router & Network Tips
 
-- **Prefer 5 GHz / 6 GHz Wi-Fi or Ethernet** for your console and client whenever possible.
-- **Keep UPnP / NAT-PMP enabled** on your router (or configure port forwarding) for smoother connections outside your home network.
-- **Check the Network screen** inside Vela Link to view your active connectivity tier and run diagnostics.
-- **On Steam Deck,** if Wi-Fi latency spikes appear during long sessions, check **Settings → Network** and review the tips in **Vela Doctor**.
+For full router guidance (LAN / Wi-Fi 5–6 GHz, ISP routers & Fritz!Box UPnP, Mesh networks, 4G/5G CGNAT & hotels) and quick troubleshooting, visit **[vela-link.pages.dev](https://vela-link.pages.dev/#router)**.
 
 ---
 
-## 🐞 Troubleshooting & Bug Reports
+## 🐛 Troubleshooting & Bug Reports
 
-If something crashes, freezes, or fails to connect:
-
-1. Open **Settings → Open Log** inside Vela Link to view **`velalink.log`** (or click **Copy Log** from an error banner).
-2. Open a new issue on **[GitHub Issues](https://github.com/mistermudd/velalink-releases/issues)** and include:
-   - **Device & OS:** e.g. *Steam Deck OLED (SteamOS)*, *Windows 11*, *macOS arm64*
-   - **Vela Link version:** e.g. `v0.7.8`
-   - **Stream source:** *Xbox Remote Play*, *PlayStation 5*, or *xCloud*
-   - **Steps to reproduce** and the relevant excerpt from `velalink.log`
+1. Check the quick fixes at **[vela-link.pages.dev/#troubleshooting](https://vela-link.pages.dev/#troubleshooting)**.
+2. Open **Settings → Log** inside Vela Link (or use the **Invia segnalazione** button to open a prefilled issue).
+3. Report issues on **[GitHub Issues](https://github.com/mistermudd/velalink-releases/issues)** with your OS, App/Host version, and stream source.
 
 ---
 
 ## ❓ FAQ
 
 <details>
-<summary><b>Is Vela Link free?</b></summary>
+<summary><b>Is Vela Link free? Are there ads?</b></summary>
 
-Yes. Vela Link is free and identical for everyone — there are no paywalls or locked features. Optional donations on [Ko-fi](https://ko-fi.com/J6D32CYLOV) help support ongoing development.
+Yes — 100% free, zero ads, no trackers, and no time limits. Optional support on [Ko-fi](https://ko-fi.com/J6D32CYLOV) helps fund ongoing development and testing.
 </details>
 
 <details>
-<summary><b>Do I need a Microsoft account to stream PlayStation 5?</b></summary>
+<summary><b>Do I need a Microsoft account to use PS5 or Vela Link Host?</b></summary>
 
-No. Choose **Local Mode** on the login screen to skip Microsoft sign-in and use PlayStation 5 Remote Play directly.
+No. Choose **Local Mode** on the login screen to skip Microsoft sign-in.
 </details>
 
 <details>
 <summary><b>Why is there no source code in this repository?</b></summary>
 
-Vela Link's source code is maintained privately. This public repository is dedicated to **official compiled releases, changelogs, update manifests (`api/version.json`), and community issue tracking**.
-</details>
-
-<details>
-<summary><b>How do updates work?</b></summary>
-
-Vela Link checks the lightweight `api/version.json` manifest published in this repository on each release, so you can see when a new version is available and grab the latest package right from the Releases page.
+Vela Link's source code is maintained privately. This public repository hosts **official compiled releases, `SHA256SUMS.txt`, changelogs, `api/version.json`, and community issue tracking**.
 </details>
 
 ---
 
 ## ☕ Support Vela Link
 
-Vela Link is **free and identical for everyone** — no subscriptions, no locked features.  
-If it improves your gaming sessions and you'd like to support ongoing development, bug fixes, and new features, you can leave a voluntary tip:
+If Vela Link makes your gaming sessions better, you can leave a completely optional tip:
 
 <div align="center">
 
