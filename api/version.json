@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-26T19:56:29Z",
+  "updated_at": "2026-12-26T20:03:38Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -20,14 +20,12 @@
     "version": "0.9.0-beta.2",
     "tag": "v0.9.0-beta.2",
     "component": "app",
-    "published_at": "2026-12-26T19:56:29Z",
+    "published_at": "2026-12-26T20:03:38Z",
     "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.2",
-    "notes": "﻿# Vela Link v0.9.0-beta.2 (Beta)\n\n### Added (Auto-Updater, Dual App/Host Versioning & Live Cloudflare D1 Diagnostics)\n- **Live Cloudflare D1 error reporting (`vela-reports.mistermudd92.workers.dev`)**:\n  - Automatic sanitized JSON v2 reports on `StreamError`, persistent `STALL` (6 s freeze/black screen), and `PANIC` hook — always including both `app_version` and `host_version`, OS/arch, environment flags (no secrets), and 16 KiB `velalink.log` tail.\n  - Added explicit **Invia segnalazione** (prefilled GitHub Issue) button, Flutter global error hooks, and `build_script/fetch_error_reports.ps1` (PowerShell 5.1 compatible).\n- **Verified in-app updater & automatic install**:\n  - Strict HTTPS allowlist + `SHA-256` verification against `SHA256SUMS.txt` (`updater_download.rs`).\n  - Windows `*-Setup.exe` auto-upgrades silently with `/SILENT /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS /NORESTART`.\n  - Linux/SteamOS atomic `.AppImage` self-replacement via `APPIMAGE` env var.\n  - Automatic once-per-session update popup (`showVelaUpdateAvailableDialog`), live progress bar, and host update banner (`VelaHostDetailSheet`).\n- **Independent `HOST_VERSION` (`0.1.0-beta.1`)**:\n  - Separate `api/version.",
+    "notes": "",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.2/VelaLink-0.9.0-beta.2-macos-arm64.dmg",
       "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.2/VelaLink-0.9.0-beta.2-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.2/VelaLink-0.9.0-beta.2-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.2/VelaLink-0.9.0-beta.2-linux-x86_64.AppImage"
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.2/VelaLink-0.9.0-beta.2-windows-x86_64-portable.zip"
     }
   },
   "host": {
