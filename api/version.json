@@ -1,8 +1,8 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-26T18:44:58Z",
+  "updated_at": "2026-12-26T19:56:29Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,16 +17,32 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.1",
-    "tag": "v0.9.0-beta.1",
-    "published_at": "2026-12-26T18:44:58Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.1",
-    "notes": "﻿# Vela Link v0.9.0-beta.1 (Beta)\n\n### Added & Improved (Beta Pre-Release — Vela Link Host, Security, Performance & Console OS Polish)\n- **Vela Link Host & Live App Catalog (`vela-host`, `host_handlers.rs`, `VelaHostDetailSheet`)**:\n  - End-to-end encrypted `ListAppsReq`/`LaunchAppReq` with whitelisted Steam/Epic app launch, cover art grid, and relay-safe `cover_path` stripping.\n  - Persistent `paired_clients`, optional custom pairing PIN (`VELA_HOST_PIN` >= 8 chars), constant-time PIN check + rate limiter (5 failures → 30 s lockout).\n  - **Windows DPAPI** (`CryptProtectData`/`CryptUnprotectData`) + `icacls` ACL protection for `velalink-host-identity.json` secret key.\n  - Relay UDP control-plane rate-limiter (`30 pkt/s` per IP, data fast-path never throttled).\n  - Performance: 30 s TTL cached app discovery offloaded to `spawn_blocking`, O(n) JSON byte budget, reused video chunk scratch buffer, in-memory `VelaHostStore`, and dynamic `NativeHostProvider` capabilities.\n- **Xbox, xCloud & PS5 Remote Play**:\n  - Automatic xCloud Free-to-Play (`xgpuwebf2p`) fallback on HTTP `400`/`403` and `WaitingForResources` queue ETA parser.\n  - Unified remote console power-off tracking (`StopReason:",
+    "version": "0.9.0-beta.2",
+    "tag": "v0.9.0-beta.2",
+    "component": "app",
+    "published_at": "2026-12-26T19:56:29Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.2",
+    "notes": "﻿# Vela Link v0.9.0-beta.2 (Beta)\n\n### Added (Auto-Updater, Dual App/Host Versioning & Live Cloudflare D1 Diagnostics)\n- **Live Cloudflare D1 error reporting (`vela-reports.mistermudd92.workers.dev`)**:\n  - Automatic sanitized JSON v2 reports on `StreamError`, persistent `STALL` (6 s freeze/black screen), and `PANIC` hook — always including both `app_version` and `host_version`, OS/arch, environment flags (no secrets), and 16 KiB `velalink.log` tail.\n  - Added explicit **Invia segnalazione** (prefilled GitHub Issue) button, Flutter global error hooks, and `build_script/fetch_error_reports.ps1` (PowerShell 5.1 compatible).\n- **Verified in-app updater & automatic install**:\n  - Strict HTTPS allowlist + `SHA-256` verification against `SHA256SUMS.txt` (`updater_download.rs`).\n  - Windows `*-Setup.exe` auto-upgrades silently with `/SILENT /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS /NORESTART`.\n  - Linux/SteamOS atomic `.AppImage` self-replacement via `APPIMAGE` env var.\n  - Automatic once-per-session update popup (`showVelaUpdateAvailableDialog`), live progress bar, and host update banner (`VelaHostDetailSheet`).\n- **Independent `HOST_VERSION` (`0.1.0-beta.1`)**:\n  - Separate `api/version.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.1/VelaLink-0.9.0-beta.1-macos-arm64.dmg",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.1/VelaLink-0.9.0-beta.1-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.1/VelaLink-0.9.0-beta.1-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.1/VelaLink-0.9.0-beta.1-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.2/VelaLink-0.9.0-beta.2-macos-arm64.dmg",
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.2/VelaLink-0.9.0-beta.2-windows-x86_64-Setup.exe",
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.2/VelaLink-0.9.0-beta.2-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.2/VelaLink-0.9.0-beta.2-linux-x86_64.AppImage"
+    }
+  },
+  "host": {
+    "stable": null,
+    "beta": {
+      "version": "0.1.0-beta.1",
+      "tag": "host-v0.1.0-beta.1",
+      "component": "host",
+      "published_at": "2026-12-26T19:56:29Z",
+      "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/host-v0.1.0-beta.1",
+      "notes": "﻿# Vela Link Host v0.1.0-beta.1 (Beta)\n\nPrima release indipendente di **Vela Link Host** (Windows x86_64):\n- Crittografia E2E ChaCha20-Poly1305 + Ed25519 + protezione identità **Windows DPAPI** + ACL icacls.\n- Discovery giochi Steam/Epic con cache 30s (spawn_blocking) e launch whitelisted.\n- Supporto Relay UDP 443, --tray e --version indipendente (HOST_VERSION).",
+      "downloads": {
+        "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.1/VelaLinkHost-0.1.0-beta.1-windows-x86_64-Setup.exe",
+        "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.1/VelaLinkHost-0.1.0-beta.1-windows-x86_64-portable.zip"
+      }
     }
   }
 }
