@@ -2,7 +2,7 @@
   "schema_version": 1,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-23T14:19:34Z",
+  "updated_at": "2026-12-26T18:44:58Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,16 +17,16 @@
     }
   },
   "beta": {
-    "version": "0.8.0",
-    "tag": "v0.8.0",
-    "published_at": "2026-12-23T14:19:34Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.8.0",
-    "notes": "﻿Vela Link v0.8.0 — Hardware Decode Zero-Copy (Windows D3D11VA + SteamOS VA-API DMA-BUF), HEVC Main10 HDR10 automatico con switch in Impostazioni e menu rapido, Vela Clarity GPU HLSL DXBC & GLSL ES 3.0, SessionAutopilot continuo con isteresi, MSOpusDecoder nativo Windows (WASAPI 100 ms) e Wi-Fi Low-Latency Optimizer.",
+    "version": "0.9.0-beta.1",
+    "tag": "v0.9.0-beta.1",
+    "published_at": "2026-12-26T18:44:58Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.1",
+    "notes": "﻿# Vela Link v0.9.0-beta.1 (Beta)\n\n### Added & Improved (Beta Pre-Release — Vela Link Host, Security, Performance & Console OS Polish)\n- **Vela Link Host & Live App Catalog (`vela-host`, `host_handlers.rs`, `VelaHostDetailSheet`)**:\n  - End-to-end encrypted `ListAppsReq`/`LaunchAppReq` with whitelisted Steam/Epic app launch, cover art grid, and relay-safe `cover_path` stripping.\n  - Persistent `paired_clients`, optional custom pairing PIN (`VELA_HOST_PIN` >= 8 chars), constant-time PIN check + rate limiter (5 failures → 30 s lockout).\n  - **Windows DPAPI** (`CryptProtectData`/`CryptUnprotectData`) + `icacls` ACL protection for `velalink-host-identity.json` secret key.\n  - Relay UDP control-plane rate-limiter (`30 pkt/s` per IP, data fast-path never throttled).\n  - Performance: 30 s TTL cached app discovery offloaded to `spawn_blocking`, O(n) JSON byte budget, reused video chunk scratch buffer, in-memory `VelaHostStore`, and dynamic `NativeHostProvider` capabilities.\n- **Xbox, xCloud & PS5 Remote Play**:\n  - Automatic xCloud Free-to-Play (`xgpuwebf2p`) fallback on HTTP `400`/`403` and `WaitingForResources` queue ETA parser.\n  - Unified remote console power-off tracking (`StopReason:",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-macos-arm64.dmg",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.1/VelaLink-0.9.0-beta.1-macos-arm64.dmg",
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.1/VelaLink-0.9.0-beta.1-windows-x86_64-Setup.exe",
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.1/VelaLink-0.9.0-beta.1-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.1/VelaLink-0.9.0-beta.1-linux-x86_64.AppImage"
     }
   }
 }
