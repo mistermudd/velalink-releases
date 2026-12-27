@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-26T20:46:23Z",
+  "updated_at": "2026-12-27T11:09:42Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -20,12 +20,14 @@
     "version": "0.9.0-beta.3",
     "tag": "v0.9.0-beta.3",
     "component": "app",
-    "published_at": "2026-12-26T20:46:23Z",
+    "published_at": "2026-12-27T11:09:42Z",
     "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.3",
-    "notes": "﻿### Added & Improved (Launch Animations, UI Polish & Host v0.1.0-beta.2)\n- **App launch & UI animations**:\n  - Added `VelaSplashScreen` (`650 ms`, `0 ms` with `Reduced Motion`, zero idle GPU ticker) while the Rust engine initializes.\n  - Added slide+fade transition to `PlayerQuickDrawer`, opaque fallback bypassing `BackdropFilter` when `Reduced Motion`/`Eco` is enabled, `AnimatedSize` transitions on Home notices/download strip, and `VelaSkeletonShimmer` + `AnimatedSwitcher` in `VelaHostDetailSheet`.\n- **Theme token consistency**:\n  - Migrated all remaining legacy hex colors (`#8B949E`, `#7EE787`, `#58A6FF`, `#0D1117`, `#2EA043`, `#E3B341`) across auth, catalog, dialogs, controller tester, onboarding, and suspend overlay to `VelaThemeTokens`.\n- **Vela Link Host (`host-v0.1.0-beta.2`)**:\n  - Added branded console startup banner and Windows tray launch notification (`show_balloon`).\n  - Added `launch_on_startup` / `show_tray_notifications` settings, `--enable-startup`/`--disable-startup`/`--status` CLI flags, friendly `AddrInUse` error, and `TrayIconGuard::update_tooltip()` (`NIM_MODIFY`).\n  - Unified `WasapiLoopbackCapture::init_with_mode()` with `set_get_eventhandle()` / `wait_for_",
+    "notes": "### Added & Improved (Launch Animations, UI Polish & Host v0.1.0-beta.2)\n- **App launch & UI animations**:\n  - Added `VelaSplashScreen` (`650 ms`, `0 ms` with `Reduced Motion`, zero idle GPU ticker) while the Rust engine initializes.\n  - Added slide+fade transition to `PlayerQuickDrawer`, opaque fallback bypassing `BackdropFilter` when `Reduced Motion`/`Eco` is enabled, `AnimatedSize` transitions on Home notices/download strip, and `VelaSkeletonShimmer` + `AnimatedSwitcher` in `VelaHostDetailSheet`.\n- **Theme token consistency**:\n  - Migrated all remaining legacy hex colors (`#8B949E`, `#7EE787`, `#58A6FF`, `#0D1117`, `#2EA043`, `#E3B341`) across auth, catalog, dialogs, controller tester, onboarding, and suspend overlay to `VelaThemeTokens`.\n- **Vela Link Host (`host-v0.1.0-beta.2`)**:\n  - Added branded console startup banner and Windows tray launch notification (`show_balloon`).\n  - Added `launch_on_startup` / `show_tray_notifications` settings, `--enable-startup`/`--disable-startup`/`--status` CLI flags, friendly `AddrInUse` error, and `TrayIconGuard::update_tooltip()` (`NIM_MODIFY`).\n  - Unified `WasapiLoopbackCapture::init_with_mode()` with `set_get_eventhandle()` / `wait_for_e",
     "downloads": {
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.3/VelaLink-0.9.0-beta.3-macos-arm64.dmg",
       "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.3/VelaLink-0.9.0-beta.3-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.3/VelaLink-0.9.0-beta.3-windows-x86_64-portable.zip"
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.3/VelaLink-0.9.0-beta.3-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.3/VelaLink-0.9.0-beta.3-linux-x86_64.AppImage"
     }
   },
   "host": {
