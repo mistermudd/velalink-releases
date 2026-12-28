@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-28T13:50:54Z",
+  "updated_at": "2026-12-28T14:08:45Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.5",
-    "tag": "v0.9.0-beta.5",
+    "version": "0.9.0-beta.6",
+    "tag": "v0.9.0-beta.6",
     "component": "app",
-    "published_at": "2026-12-28T13:50:54Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.5",
-    "notes": "Fase 14: auto-resize schermo PC Host (client_width/height/fps), StreamSourceProfile animato, filtro Tutti/Xbox/PS5/PC, IP remoto PS5, Live Gamepad Tester reale, xCloud app window SteamOS VA-API.",
+    "published_at": "2026-12-28T14:08:45Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.6",
+    "notes": "Copertine Steam reali 2:3 dal CDN (fallback header.jpg), riavvio automatico AppImage dopo aggiornamento e verifica SHA256SUMS.txt blindata.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.5/VelaLink-0.9.0-beta.5-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.5/VelaLink-0.9.0-beta.5-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.6/VelaLink-0.9.0-beta.6-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.6/VelaLink-0.9.0-beta.6-linux-x86_64.AppImage"
     }
   },
   "host": {
