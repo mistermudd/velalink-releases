@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-28T14:08:45Z",
+  "updated_at": "2026-12-28T14:53:31Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.6",
-    "tag": "v0.9.0-beta.6",
+    "version": "0.9.0-beta.7",
+    "tag": "v0.9.0-beta.7",
     "component": "app",
-    "published_at": "2026-12-28T14:08:45Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.6",
-    "notes": "Copertine Steam reali 2:3 dal CDN (fallback header.jpg), riavvio automatico AppImage dopo aggiornamento e verifica SHA256SUMS.txt blindata.",
+    "published_at": "2026-12-28T14:53:31Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.7",
+    "notes": "xCloud 100% in-app con CEF 149 (Chromium 149), audio live PCM-i16 48 kHz stereo da Vela Link Host, copertine Steam 2:3 e riavvio automatico AppImage.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.6/VelaLink-0.9.0-beta.6-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.6/VelaLink-0.9.0-beta.6-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.7/VelaLink-0.9.0-beta.7-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.7/VelaLink-0.9.0-beta.7-linux-x86_64.AppImage"
     }
   },
   "host": {
