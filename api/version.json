@@ -2,18 +2,20 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-28T09:29:55Z",
+  "updated_at": "2026-12-28T09:33:13Z",
   "stable": null,
   "beta": {
     "version": "0.9.0-beta.4",
     "tag": "v0.9.0-beta.4",
     "component": "app",
-    "published_at": "2026-12-28T09:29:55Z",
+    "published_at": "2026-12-28T09:33:13Z",
     "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.4",
-    "notes": "",
+    "notes": "### Added & Fixed (LAN Host Auto-Discovery, Official xCloud & UI Polish)\n- **Vela Link Host LAN auto-discovery (`UDP 48901`)**:\n  - Added `VELA_DISCOVER_V1` / `VELA_HOST_ANNOUNCE_V1` JSON discovery wire protocol in `vela-protocol` (PIN never transmitted), non-blocking responder in `velalink-host`, and `DiscoverVelaHosts` / `VelaHostsDiscovered` in `vela-engine`.\n  - Updated *Add Device → PC Gaming* to auto-scan the LAN, show clickable discovered PC cards, and renamed *«Verifica Rete»* to *«Cerca PC in LAN»*.\n- **Official Xbox Cloud Gaming launch (Option B)**:\n  - Clicking an xCloud title now opens `https://www.xbox.com/play/launch/<slug>/<titleId>` in the default browser for full Microsoft account compatibility (zero `MsaVeto` errors).\n- **UI & responsiveness fixes**:\n  - Deferred `getRouterGuide()` FFI lookup in `RouterGuideView` to eliminate the micro-freeze when opening *Guida Router & Fuori Casa*.\n  - Wrapped *Guida ai Tier di Connettività & Metriche* in a collapsible `ExpansionTile` on the Network page.\n  - Added `localPort` / `remoteAddr` / `remotePort` / `preferRemote` fields to `PairedPsConsole` and clarified LAN/WAN input in the PlayStation wizard.\n  - Fixed mojibake `Wind",
     "downloads": {
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-macos-arm64.dmg",
       "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-windows-x86_64-portable.zip"
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-windows-x86_64-portable.zip",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-linux-x86_64.AppImage"
     }
   },
   "host": {
