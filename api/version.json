@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-28T15:32:28Z",
+  "updated_at": "2026-12-28T15:57:55Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.9",
-    "tag": "v0.9.0-beta.9",
+    "version": "0.9.0-beta.10",
+    "tag": "v0.9.0-beta.10",
     "component": "app",
-    "published_at": "2026-12-28T15:32:28Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.9",
-    "notes": "Build leggera senza CEF (DMG 20 MB, AppImage 19 MB): riabilitato xCloud WebRTC nativo con logging HTTP completo di POST /connect, fallback Apri xCloud (Web) e allineamento a vela_link_host (fix framerate 60 Hz).",
+    "published_at": "2026-12-28T15:57:55Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.10",
+    "notes": "Errori persistenti, avviso disconnessione globale, testi Rete & Relay semplificati, Quick Pair LAN automatico (IP + PIN + Relay allineato a vela_link_host@6838172), supporto PIN 6–8 cifre e fallback automatico LAN -> Relay UDP 443.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.9/VelaLink-0.9.0-beta.9-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.9/VelaLink-0.9.0-beta.9-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.10/VelaLink-0.9.0-beta.10-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.10/VelaLink-0.9.0-beta.10-linux-x86_64.AppImage"
     }
   },
   "host": {
