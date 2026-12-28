@@ -2,47 +2,22 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-27T11:09:42Z",
-  "stable": {
-    "version": "0.8.0",
-    "tag": "v0.8.0",
-    "published_at": "2026-12-23T14:19:34Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.8.0",
-    "notes": "﻿Vela Link v0.8.0 — Hardware Decode Zero-Copy (Windows D3D11VA + SteamOS VA-API DMA-BUF), HEVC Main10 HDR10 automatico con switch in Impostazioni e menu rapido, Vela Clarity GPU HLSL DXBC & GLSL ES 3.0, SessionAutopilot continuo con isteresi, MSOpusDecoder nativo Windows (WASAPI 100 ms) e Wi-Fi Low-Latency Optimizer.",
-    "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-macos-arm64.dmg",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-linux-x86_64.AppImage"
-    }
-  },
+  "updated_at": "2026-12-28T09:29:55Z",
+  "stable": null,
   "beta": {
-    "version": "0.9.0-beta.3",
-    "tag": "v0.9.0-beta.3",
+    "version": "0.9.0-beta.4",
+    "tag": "v0.9.0-beta.4",
     "component": "app",
-    "published_at": "2026-12-27T11:09:42Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.3",
-    "notes": "### Added & Improved (Launch Animations, UI Polish & Host v0.1.0-beta.2)\n- **App launch & UI animations**:\n  - Added `VelaSplashScreen` (`650 ms`, `0 ms` with `Reduced Motion`, zero idle GPU ticker) while the Rust engine initializes.\n  - Added slide+fade transition to `PlayerQuickDrawer`, opaque fallback bypassing `BackdropFilter` when `Reduced Motion`/`Eco` is enabled, `AnimatedSize` transitions on Home notices/download strip, and `VelaSkeletonShimmer` + `AnimatedSwitcher` in `VelaHostDetailSheet`.\n- **Theme token consistency**:\n  - Migrated all remaining legacy hex colors (`#8B949E`, `#7EE787`, `#58A6FF`, `#0D1117`, `#2EA043`, `#E3B341`) across auth, catalog, dialogs, controller tester, onboarding, and suspend overlay to `VelaThemeTokens`.\n- **Vela Link Host (`host-v0.1.0-beta.2`)**:\n  - Added branded console startup banner and Windows tray launch notification (`show_balloon`).\n  - Added `launch_on_startup` / `show_tray_notifications` settings, `--enable-startup`/`--disable-startup`/`--status` CLI flags, friendly `AddrInUse` error, and `TrayIconGuard::update_tooltip()` (`NIM_MODIFY`).\n  - Unified `WasapiLoopbackCapture::init_with_mode()` with `set_get_eventhandle()` / `wait_for_e",
+    "published_at": "2026-12-28T09:29:55Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.4",
+    "notes": "",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.3/VelaLink-0.9.0-beta.3-macos-arm64.dmg",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.3/VelaLink-0.9.0-beta.3-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.3/VelaLink-0.9.0-beta.3-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.3/VelaLink-0.9.0-beta.3-linux-x86_64.AppImage"
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-windows-x86_64-Setup.exe",
+      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-windows-x86_64-portable.zip"
     }
   },
   "host": {
     "stable": null,
-    "beta": {
-      "version": "0.1.0-beta.2",
-      "tag": "host-v0.1.0-beta.2",
-      "component": "host",
-      "published_at": "2026-12-26T20:46:23Z",
-      "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/host-v0.1.0-beta.2",
-      "notes": "﻿### Vela Link Host 0.1.0-beta.2 (Windows x86_64 beta)\n- Branded console startup banner & Windows tray launch notification (show_balloon).\n- launch_on_startup / show_tray_notifications config + --enable-startup/--disable-startup/--status CLI flags.\n- Friendly AddrInUse error handling & TrayIconGuard::update_tooltip() (NIM_MODIFY).\n- Unified WasapiLoopbackCapture::init_with_mode() with set_get_eventhandle() / wait_for_event().",
-      "downloads": {
-        "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.2/VelaLinkHost-0.1.0-beta.2-windows-x86_64-Setup.exe",
-        "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.2/VelaLinkHost-0.1.0-beta.2-windows-x86_64-portable.zip"
-      }
-    }
+    "beta": null
   }
 }
