@@ -2,24 +2,45 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-28T09:33:13Z",
-  "stable": null,
-  "beta": {
-    "version": "0.9.0-beta.4",
-    "tag": "v0.9.0-beta.4",
+  "updated_at": "2026-12-28T13:50:54Z",
+  "stable": {
+    "version": "0.8.0",
+    "tag": "v0.8.0",
     "component": "app",
-    "published_at": "2026-12-28T09:33:13Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.4",
-    "notes": "### Added & Fixed (LAN Host Auto-Discovery, Official xCloud & UI Polish)\n- **Vela Link Host LAN auto-discovery (`UDP 48901`)**:\n  - Added `VELA_DISCOVER_V1` / `VELA_HOST_ANNOUNCE_V1` JSON discovery wire protocol in `vela-protocol` (PIN never transmitted), non-blocking responder in `velalink-host`, and `DiscoverVelaHosts` / `VelaHostsDiscovered` in `vela-engine`.\n  - Updated *Add Device → PC Gaming* to auto-scan the LAN, show clickable discovered PC cards, and renamed *«Verifica Rete»* to *«Cerca PC in LAN»*.\n- **Official Xbox Cloud Gaming launch (Option B)**:\n  - Clicking an xCloud title now opens `https://www.xbox.com/play/launch/<slug>/<titleId>` in the default browser for full Microsoft account compatibility (zero `MsaVeto` errors).\n- **UI & responsiveness fixes**:\n  - Deferred `getRouterGuide()` FFI lookup in `RouterGuideView` to eliminate the micro-freeze when opening *Guida Router & Fuori Casa*.\n  - Wrapped *Guida ai Tier di Connettività & Metriche* in a collapsible `ExpansionTile` on the Network page.\n  - Added `localPort` / `remoteAddr` / `remotePort` / `preferRemote` fields to `PairedPsConsole` and clarified LAN/WAN input in the PlayStation wizard.\n  - Fixed mojibake `Wind",
+    "published_at": "2026-12-24T00:00:00Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.8.0",
+    "notes": "Stable release v0.8.0",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-macos-arm64.dmg",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-windows-x86_64-Setup.exe",
-      "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-windows-x86_64-portable.zip",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.4/VelaLink-0.9.0-beta.4-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-linux-x86_64.AppImage",
+      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-windows-x86_64-Setup.exe"
+    }
+  },
+  "beta": {
+    "version": "0.9.0-beta.5",
+    "tag": "v0.9.0-beta.5",
+    "component": "app",
+    "published_at": "2026-12-28T13:50:54Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.5",
+    "notes": "Fase 14: auto-resize schermo PC Host (client_width/height/fps), StreamSourceProfile animato, filtro Tutti/Xbox/PS5/PC, IP remoto PS5, Live Gamepad Tester reale, xCloud app window SteamOS VA-API.",
+    "downloads": {
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.5/VelaLink-0.9.0-beta.5-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.5/VelaLink-0.9.0-beta.5-linux-x86_64.AppImage"
     }
   },
   "host": {
     "stable": null,
-    "beta": null
+    "beta": {
+      "version": "0.1.0-beta.2",
+      "tag": "host-v0.1.0-beta.2",
+      "component": "host",
+      "published_at": "2026-12-27T00:00:00Z",
+      "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/host-v0.1.0-beta.2",
+      "notes": "Vela Link Host beta 2",
+      "downloads": {
+        "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.2/VelaLinkHost-0.1.0-beta.2-windows-x86_64-Setup.exe",
+        "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.2/VelaLinkHost-0.1.0-beta.2-windows-x86_64-portable.zip"
+      }
+    }
   }
 }
