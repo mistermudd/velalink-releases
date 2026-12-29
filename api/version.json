@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-29T14:03:39Z",
+  "updated_at": "2026-12-29T14:23:55Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.22",
-    "tag": "v0.9.0-beta.22",
+    "version": "0.9.0-beta.23",
+    "tag": "v0.9.0-beta.23",
     "component": "app",
-    "published_at": "2026-12-29T14:03:39Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.22",
-    "notes": "Fluidità 60fps: double-buffer max_depth=2 in LatestFrameSlot su PC Host (corregge il calo fps_pres 38-45 rilevato su D1 #35) + stop _ambientLightSpill su Linux; rimossa SnackBar grigia ridondante su avvio PC Host + linguetta destra invisibile a riposo + scrollbar teal/trasparente; Soluzione A UI (D-Pad/A/B reali, Apri xCloud primario); errori italiani (AUTH·XBOX, HOST·TIMEOUT, RETE·UDP); nuove schermate splash e connessione console/PC.",
+    "published_at": "2026-12-29T14:23:55Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.23",
+    "notes": "5 ottimizzazioni fluidità e sincronia A/V: SpscAudioRing 25/50/80ms (risolve A/V +121ms); FilterQuality.low su texture video (bilinear hardware leggero); pacer VSync 15ms (spiana 53<->66 fps); FBO attach singolo (stop 60 glFramebufferTexture2D/s); GL uniform cache (stop 660 glUniform1f/s).",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.22/VelaLink-0.9.0-beta.22-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.22/VelaLink-0.9.0-beta.22-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.23/VelaLink-0.9.0-beta.23-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.23/VelaLink-0.9.0-beta.23-linux-x86_64.AppImage"
     }
   },
   "host": {
