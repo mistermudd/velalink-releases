@@ -1,45 +1,56 @@
 {
-  "schema_version": 2,
-  "product": "Vela Link",
-  "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-29T15:56:00Z",
-  "stable": {
-    "version": "1.0.0",
-    "tag": "v1.0.0",
-    "component": "app",
-    "published_at": "2026-12-29T15:56:00Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v1.0.0",
-    "notes": "Vela Link v1.0.0 Stable: streaming nativo PC Host (XOR FEC, RTT reale, chiusura opzionale gioco), SteamOS VA-API zero-copy, Xbox/xCloud/PS5 Remote Play, Quick Drawer Console-OS rinnovato.",
-    "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-linux-x86_64.AppImage"
-    }
-  },
-  "beta": {
-    "version": "1.0.0",
-    "tag": "v1.0.0",
-    "component": "app",
-    "published_at": "2026-12-29T15:56:00Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v1.0.0",
-    "notes": "Vela Link v1.0.0 Stable: streaming nativo PC Host (XOR FEC, RTT reale, chiusura opzionale gioco), SteamOS VA-API zero-copy, Xbox/xCloud/PS5 Remote Play, Quick Drawer Console-OS rinnovato.",
-    "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-linux-x86_64.AppImage"
-    }
-  },
-  "host": {
-    "stable": null,
-    "beta": {
-      "version": "0.1.0-beta.3",
-      "tag": "host-v0.1.0-beta.3",
-      "component": "host",
-      "published_at": "2026-12-29T09:31:59Z",
-      "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/host-v0.1.0-beta.3",
-      "notes": "Vela Link Host beta 3: auto-discovery mac_addr per Wake-on-LAN zero-config (solo stessa LAN), policy LAN vs WAN/Relay con PIN manuale SHA-256 e lockout brute-force, fix cambio risoluzione auto_match_resolution, pipeline lock-free Video/Audio/Input, zero-alloc seal_packet_into e restyling Impostazioni con barra Salva flottante.",
-      "downloads": {
-        "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.3/VelaLinkHost-0.1.0-beta.3-windows-x86_64-Setup.exe",
-        "windows_x86_64_portable": "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.3/VelaLinkHost-0.1.0-beta.3-windows-x86_64-portable.zip"
-      }
-    }
-  }
+    "schema_version":  2,
+    "product":  "Vela Link",
+    "repository":  "mistermudd/velalink-releases",
+    "updated_at":  "2026-12-29T15:57:00Z",
+    "stable":  {
+                   "version":  "1.0.0",
+                   "tag":  "v1.0.0",
+                   "component":  "app",
+                   "published_at":  "2026-12-29T15:56:00Z",
+                   "release_url":  "https://github.com/mistermudd/velalink-releases/releases/tag/v1.0.0",
+                   "notes":  "Vela Link v1.0.0 Stable: streaming nativo PC Host (XOR FEC, RTT reale, chiusura opzionale gioco), SteamOS VA-API zero-copy, Xbox/xCloud/PS5 Remote Play, Quick Drawer Console-OS rinnovato.",
+                   "downloads":  {
+                                     "macos_arm64":  "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-macos-arm64.dmg",
+                                     "linux_x86_64_appimage":  "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-linux-x86_64.AppImage"
+                                 }
+               },
+    "beta":  {
+                 "version":  "1.0.0",
+                 "tag":  "v1.0.0",
+                 "component":  "app",
+                 "published_at":  "2026-12-29T15:56:00Z",
+                 "release_url":  "https://github.com/mistermudd/velalink-releases/releases/tag/v1.0.0",
+                 "notes":  "Vela Link v1.0.0 Stable: streaming nativo PC Host (XOR FEC, RTT reale, chiusura opzionale gioco), SteamOS VA-API zero-copy, Xbox/xCloud/PS5 Remote Play, Quick Drawer Console-OS rinnovato.",
+                 "downloads":  {
+                                   "macos_arm64":  "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-macos-arm64.dmg",
+                                   "linux_x86_64_appimage":  "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-linux-x86_64.AppImage"
+                               }
+             },
+    "host":  {
+                 "stable":  {
+                                "version":  "0.1.0",
+                                "tag":  "host-v0.1.0",
+                                "component":  "host",
+                                "published_at":  "2026-12-29T15:57:00Z",
+                                "release_url":  "https://github.com/mistermudd/velalink-releases/releases/tag/host-v0.1.0",
+                                "notes":  "Vela Link Host v0.1.0 Stable: nuova UI Desktop Flutter con icona dedicata e tray nativa, streaming 60/90/120 FPS con DXGI phase-lock e XOR FEC, profilo Qualità Adattivo Auto/Manuale con scaling bitrate a caldo ICodecAPI, auto-resize 144Hz, auto-mute, ViGEmBus Xbox 360, foreground focus automatico e chiusura gioco opzionale su Disconnect.",
+                                "downloads":  {
+                                                  "windows_x86_64_installer":  "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0/VelaLinkHost-0.1.0-windows-x86_64-Setup.exe",
+                                                  "windows_x86_64_portable":  "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0/VelaLinkHost-0.1.0-windows-x86_64-portable.zip"
+                                              }
+                            },
+                 "beta":  {
+                              "version":  "0.1.0-beta.3",
+                              "tag":  "host-v0.1.0-beta.3",
+                              "component":  "host",
+                              "published_at":  "2026-12-29T09:31:59Z",
+                              "release_url":  "https://github.com/mistermudd/velalink-releases/releases/tag/host-v0.1.0-beta.3",
+                              "notes":  "Vela Link Host beta 3: auto-discovery mac_addr per Wake-on-LAN zero-config (solo stessa LAN), policy LAN vs WAN/Relay con PIN manuale SHA-256 e lockout brute-force, fix cambio risoluzione auto_match_resolution, pipeline lock-free Video/Audio/Input, zero-alloc seal_packet_into e restyling Impostazioni con barra Salva flottante.",
+                              "downloads":  {
+                                                "windows_x86_64_installer":  "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.3/VelaLinkHost-0.1.0-beta.3-windows-x86_64-Setup.exe",
+                                                "windows_x86_64_portable":  "https://github.com/mistermudd/velalink-releases/releases/download/host-v0.1.0-beta.3/VelaLinkHost-0.1.0-beta.3-windows-x86_64-portable.zip"
+                                            }
+                          }
+             }
 }
