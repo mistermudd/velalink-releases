@@ -2,30 +2,29 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-29T15:42:00Z",
+  "updated_at": "2026-12-29T15:56:00Z",
   "stable": {
-    "version": "0.8.0",
-    "tag": "v0.8.0",
+    "version": "1.0.0",
+    "tag": "v1.0.0",
     "component": "app",
-    "published_at": "2026-12-24T00:00:00Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.8.0",
-    "notes": "Stable release v0.8.0",
+    "published_at": "2026-12-29T15:56:00Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v1.0.0",
+    "notes": "Vela Link v1.0.0 Stable: streaming nativo PC Host (XOR FEC, RTT reale, chiusura opzionale gioco), SteamOS VA-API zero-copy, Xbox/xCloud/PS5 Remote Play, Quick Drawer Console-OS rinnovato.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-linux-x86_64.AppImage",
-      "windows_x86_64_installer": "https://github.com/mistermudd/velalink-releases/releases/download/v0.8.0/VelaLink-0.8.0-windows-x86_64-Setup.exe"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-linux-x86_64.AppImage"
     }
   },
   "beta": {
-    "version": "0.9.0-beta.26",
-    "tag": "v0.9.0-beta.26",
+    "version": "1.0.0",
+    "tag": "v1.0.0",
     "component": "app",
-    "published_at": "2026-12-29T15:42:00Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.26",
-    "notes": "Quick Drawer rinnovato (Video/Audio/HUD/Sessione + griglia 2x2 HUD), popup Disconnetti con scelta chiudi/lascia gioco su PC Host, RTT reale ogni 3s, ripristino IDR immediato, Linux 60fps default, rimozione Verifica Abbonamento xCloud e fix canale Stable/Beta.",
+    "published_at": "2026-12-29T15:56:00Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v1.0.0",
+    "notes": "Vela Link v1.0.0 Stable: streaming nativo PC Host (XOR FEC, RTT reale, chiusura opzionale gioco), SteamOS VA-API zero-copy, Xbox/xCloud/PS5 Remote Play, Quick Drawer Console-OS rinnovato.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.26/VelaLink-0.9.0-beta.26-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.26/VelaLink-0.9.0-beta.26-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v1.0.0/VelaLink-1.0.0-linux-x86_64.AppImage"
     }
   },
   "host": {
