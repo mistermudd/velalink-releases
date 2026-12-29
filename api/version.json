@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-29T12:04:49Z",
+  "updated_at": "2026-12-29T12:20:40Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.17",
-    "tag": "v0.9.0-beta.17",
+    "version": "0.9.0-beta.18",
+    "tag": "v0.9.0-beta.18",
     "component": "app",
-    "published_at": "2026-12-29T12:04:49Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.17",
-    "notes": "Fast-path try_recv_from UDP drain in host_client.rs (zero timer overhead per datagram su burst video+audio in movimento); aggiornamento dinamico videoWidth/videoHeight ad ogni TelemetryTick per evitare ritagli aspect ratio.",
+    "published_at": "2026-12-29T12:20:40Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.18",
+    "notes": "Volume/Mute live anche su PC Host + rimosso dropdown uscita audio non live nel Quick Drawer; riconnessione automatica potenziata (5 tentativi ping+IDR, timeout 15s); VIDEO_QUEUE_CAPACITY=3 per input lag ridotto; schermata di caricamento sonar dedicata per PC Host/Desktop; scrollbar sempre visibile + drag touch/trackpad in Game Mode; banner Game Mode in xCloud (STEAM -> cambia finestra); sfondo aurora animato e più vivido su Linux/SteamOS.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.17/VelaLink-0.9.0-beta.17-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.17/VelaLink-0.9.0-beta.17-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.18/VelaLink-0.9.0-beta.18-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.18/VelaLink-0.9.0-beta.18-linux-x86_64.AppImage"
     }
   },
   "host": {
