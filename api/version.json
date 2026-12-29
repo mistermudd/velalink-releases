@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-29T11:47:10Z",
+  "updated_at": "2026-12-29T12:04:49Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.16",
-    "tag": "v0.9.0-beta.16",
+    "version": "0.9.0-beta.17",
+    "tag": "v0.9.0-beta.17",
     "component": "app",
-    "published_at": "2026-12-29T11:47:10Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.16",
-    "notes": "SteamOS Game Mode 1280x800 fullscreen senza bande nere + pulsante Esci in sidebar; fix blocco/schermata bianca al rientro dallo streaming (EGL context guard su Linux); fix IDR storm su movimento e telemetria reale fps_presented; auto-refresh launch-steam.sh e fallback anti-127; single-instance guard.",
+    "published_at": "2026-12-29T12:04:49Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.17",
+    "notes": "Fast-path try_recv_from UDP drain in host_client.rs (zero timer overhead per datagram su burst video+audio in movimento); aggiornamento dinamico videoWidth/videoHeight ad ogni TelemetryTick per evitare ritagli aspect ratio.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.16/VelaLink-0.9.0-beta.16-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.16/VelaLink-0.9.0-beta.16-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.17/VelaLink-0.9.0-beta.17-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.17/VelaLink-0.9.0-beta.17-linux-x86_64.AppImage"
     }
   },
   "host": {
