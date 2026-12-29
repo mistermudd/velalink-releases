@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-29T13:37:46Z",
+  "updated_at": "2026-12-29T13:46:16Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.20",
-    "tag": "v0.9.0-beta.20",
+    "version": "0.9.0-beta.21",
+    "tag": "v0.9.0-beta.21",
     "component": "app",
-    "published_at": "2026-12-29T13:37:46Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.20",
-    "notes": "Priorità GTK alzata a G_PRIORITY_HIGH_IDLE in vela_video_texture_plugin.cc per ridurre i frame sovrascritti in LatestFrameSlot (drop=4072 rilevato su Steam Deck VaApiDmabuf) e migliorare la fluidità di presentazione.",
+    "published_at": "2026-12-29T13:46:16Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.21",
+    "notes": "Fix Xbox in SteamOS Game Mode: fallback sicuro su file 0600 (~/.config/velalink/tokens/*.tok) quando KWallet / org.freedesktop.secrets non è attivo, con auto-migrazione bidirezionale tra Desktop Mode e Game Mode; fix falso errore 'WebRTC' causato da 'ice' dentro 'service' in vela_error_banner.dart.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.20/VelaLink-0.9.0-beta.20-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.20/VelaLink-0.9.0-beta.20-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.21/VelaLink-0.9.0-beta.21-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.21/VelaLink-0.9.0-beta.21-linux-x86_64.AppImage"
     }
   },
   "host": {
