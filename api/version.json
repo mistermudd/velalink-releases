@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-29T10:42:57Z",
+  "updated_at": "2026-12-29T11:26:26Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.14",
-    "tag": "v0.9.0-beta.14",
+    "version": "0.9.0-beta.15",
+    "tag": "v0.9.0-beta.15",
     "component": "app",
-    "published_at": "2026-12-29T10:42:57Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.14",
-    "notes": "Fix Aggiungi a Steam (StartDir quotato, scrittura atomica su tutti i userdata, avviso SteamOS), allineamento mac_addr WoL con host-v0.1.0-beta.3 e test di regressione.",
+    "published_at": "2026-12-29T11:26:26Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.15",
+    "notes": "Fix avvio da Steam (Desktop e Gaming Mode) con wrapper automatico launch-steam.sh + log diagnostic e perf fluidità PC Host (loop video prioritario, coda 8 + IDR immediato su drop).",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.14/VelaLink-0.9.0-beta.14-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.14/VelaLink-0.9.0-beta.14-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.15/VelaLink-0.9.0-beta.15-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.15/VelaLink-0.9.0-beta.15-linux-x86_64.AppImage"
     }
   },
   "host": {
