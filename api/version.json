@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-29T14:23:55Z",
+  "updated_at": "2026-12-29T14:54:00Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.23",
-    "tag": "v0.9.0-beta.23",
+    "version": "0.9.0-beta.24",
+    "tag": "v0.9.0-beta.24",
     "component": "app",
-    "published_at": "2026-12-29T14:23:55Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.23",
-    "notes": "5 ottimizzazioni fluidità e sincronia A/V: SpscAudioRing 25/50/80ms (risolve A/V +121ms); FilterQuality.low su texture video (bilinear hardware leggero); pacer VSync 15ms (spiana 53<->66 fps); FBO attach singolo (stop 60 glFramebufferTexture2D/s); GL uniform cache (stop 660 glUniform1f/s).",
+    "published_at": "2026-12-29T14:54:00Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.24",
+    "notes": "90 Hz OLED frame-pacing (rimosso defer 15ms, re-notify double-buffer, PTS dinamico, pool VA-API 22, selettore FPS Auto/60/90/120), reassembler UDP a 2 slot, input prioritario + deadzone 7%, HUD FPS presentati & jitter reale, nuova pagina xCloud senza verifica abbonamento, fix ottimizzatore Wi-Fi SteamOS nmcli.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.23/VelaLink-0.9.0-beta.23-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.23/VelaLink-0.9.0-beta.23-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.24/VelaLink-0.9.0-beta.24-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.24/VelaLink-0.9.0-beta.24-linux-x86_64.AppImage"
     }
   },
   "host": {
