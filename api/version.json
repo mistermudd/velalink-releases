@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Vela Link",
   "repository": "mistermudd/velalink-releases",
-  "updated_at": "2026-12-28T16:44:26Z",
+  "updated_at": "2026-12-29T09:26:15Z",
   "stable": {
     "version": "0.8.0",
     "tag": "v0.8.0",
@@ -17,15 +17,15 @@
     }
   },
   "beta": {
-    "version": "0.9.0-beta.12",
-    "tag": "v0.9.0-beta.12",
+    "version": "0.9.0-beta.13",
+    "tag": "v0.9.0-beta.13",
     "component": "app",
-    "published_at": "2026-12-28T16:44:26Z",
-    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.12",
-    "notes": "xCloud via XCloudWindowLauncher (finestra dedicata app-mode del browser di sistema con profilo persistente, Widevine DRM, controller nativi e fullscreen automatico in SteamOS Game Mode) + exchange_for_xcloud_transfer_token pronto per futuro client_id partner Microsoft.",
+    "published_at": "2026-12-29T09:26:15Z",
+    "release_url": "https://github.com/mistermudd/velalink-releases/releases/tag/v0.9.0-beta.13",
+    "notes": "Fase 15 completa: toggle privacy + VELA_DISABLE_TELEMETRY=1, autopilot LAN tarato, auto-fix udev Flatpak su SteamOS, selettore risoluzione PC Host, Wake-on-LAN (Accendi PC), auto-recovery 2x IDR e riepilogo sessione.",
     "downloads": {
-      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.12/VelaLink-0.9.0-beta.12-macos-arm64.dmg",
-      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.12/VelaLink-0.9.0-beta.12-linux-x86_64.AppImage"
+      "macos_arm64": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.13/VelaLink-0.9.0-beta.13-macos-arm64.dmg",
+      "linux_x86_64_appimage": "https://github.com/mistermudd/velalink-releases/releases/download/v0.9.0-beta.13/VelaLink-0.9.0-beta.13-linux-x86_64.AppImage"
     }
   },
   "host": {
